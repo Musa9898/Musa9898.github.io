@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.orioncreative.projectmonitor",
       "sha256_cert_fingerprints": [
-        "A4:7C:16:65:D8:70:05:2A:56:A5:7D:7E:5A:CF:70:BE:5E:4D:D9:C0:B9:EB:D4:F1:74:1C:DE:E9:7C:22:53:81"
+        "A4:7C:16:65:D8:70:05:2A:56:A5:7D:7E:5A:CF:70:BE:5E:4D:D9:C0:B9:EB:D4:F1:74:1C:DE:E9:7C:22:53:81",
+        "B6:32:63:06:E5:26:67:59:E7:D6:23:26:35:3D:46:9D:CF:12:65:9B:DD:87:89:47:32:8A:D4:4A:7D:9E:9F:44"
       ]
     }
   }
